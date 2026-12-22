@@ -1,0 +1,38 @@
+# Rose Ink · dark jade, mint and the rose moth from Papillon
+mode = "dark"
+
+accent = "#e36ba5"
+selection = "#354747"
+selection_foreground = "#fffaf5"
+muted = "#829a93"
+
+# Keep persistent window edges quieter than the focused input.
+hyprland_active_border = "#6a978d"
+hyprland_inactive_border = "#283835"
+
+background = "#070d0e"
+dark_background = "#030707"
+darker_background = "#000000"
+lighter_background = "#142120"
+
+foreground = "#eeeae6"
+dark_foreground = "#a9bcb4"
+light_foreground = "#f7f5ef"
+bright_foreground = "#fffdfa"
+
+# Dusty lilac occupies the editor's orange slot for literals and changes.
+red = "#f47d8b"
+orange = "#c8addb"
+yellow = "#e2d397"
+green = "#89ccb7"
+cyan = "#78ced6"
+blue = "#8ab6e1"
+magenta = "#e36ba5"
+brown = "#b894a7"
+
+bright_red = "#ffadb7"
+bright_yellow = "#f5eabb"
+bright_green = "#aeefcd"
+bright_cyan = "#a2e7ec"
+bright_blue = "#b2d8ff"
+bright_magenta = "#ff9ecb"

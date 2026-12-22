@@ -1,0 +1,4 @@
+[lock]
+border = "hyprland.active-border"
+border-active = "#e36ba5"
+placeholder = "#a9bcb4"
