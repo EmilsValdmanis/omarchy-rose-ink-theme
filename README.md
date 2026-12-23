@@ -2,7 +2,16 @@
 
 A dark [Omarchy](https://omarchy.org/) theme inspired by mint and white Keychron Q1 HE keycaps. Teal frames the active window. Rose magenta highlights the moth in **Papillon**, the default wallpaper.
 
-![Rose Ink with Glassy Foot and btop windows to the left of the veiled figure and rose moth](preview.png)
+![Omarchy desktop with Neovim and btop in Glassy Foot windows beside Papillon](preview.png)
+
+The 4K screenshot shows Neovim displaying [Aether’s Lua source](https://github.com/bjarneo/aether.nvim/blob/02af9ba1ef9d6f136a6b20404d39f2a4e3857e16/lua/aether/theme.lua#L11-L35) and btop displaying CPU and memory usage. Both run in Foot with JetBrains Mono and Omarchy’s Glassy setting.
+
+<details>
+<summary>Show the Omarchy menu</summary>
+
+![The Omarchy menu over the blurred Rose Ink desktop](.github/gallery/menu.webp)
+
+</details>
 
 ## Install
 
@@ -12,7 +21,7 @@ For the btop colors shown in the preview and Rose Ink’s custom shell and T3 Co
 omarchy theme install https://github.com/EmilsValdmanis/omarchy-rose-ink-theme.git
 ```
 
-The preview uses Glassy windows, JetBrains Mono and a custom terminal layout. Rose Ink leaves those preferences alone.
+Rose Ink leaves your font, window layout and transparency settings alone.
 
 **Marketplace installs** include the palette, all five wallpapers and the Papillon intro. The [Omarchy registry](https://github.com/omacom/omarchy-theme-registry#what-gets-checked) leaves app colors to Omarchy. The teal window border comes from the palette, but btop graphs, shell controls, lock screen and T3 Code buttons can look different from the GitHub install.
 
